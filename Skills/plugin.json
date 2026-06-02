@@ -1,0 +1,15 @@
+{
+  "name": "apartment-agent-skills",
+  "version": "1.0.0",
+  "description": "Reusable skills for web scraping, content extraction, deduplication, and email digests. Available as MCP tools in both Antigravity and Claude Desktop.",
+  "author": {
+    "name": "Apartment Hunter"
+  },
+  "keywords": ["scraping", "email", "dedup", "mcp", "realestate", "yad2", "facebook"],
+  "mcpServers": {
+    "apartment-agent-skills": {
+      "command": "python",
+      "args": ["/path/to/your/Antigravity/Skills/mcp_server.py"]
+    }
+  }
+}

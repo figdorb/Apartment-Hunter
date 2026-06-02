@@ -1,0 +1,13 @@
+# Core runtime
+playwright>=1.40.0
+beautifulsoup4>=4.12.0
+requests>=2.31.0
+
+# MCP server
+mcp>=1.0.0
+
+# Optional: read cookies directly from Chrome without session_setup
+browser-cookie3>=0.19.1
+
+# Optional: for CLI convenience scripts that read .env
+python-dotenv>=1.0.0

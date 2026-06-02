@@ -1,0 +1,46 @@
+# ============================================================
+# Credentials & Secrets — NEVER commit these
+# ============================================================
+.env
+.env.txt
+*.env
+
+# Session cookies (contain your personal authentication tokens)
+facebook_cookies.json
+yad2_cookies.json
+Skills/fb_cookies.json
+Skills/yad2_cookies.json
+Skills/*_cookies.json
+
+# ============================================================
+# Local data
+# ============================================================
+# SQLite database (contains your personal listing history)
+listings.db
+Skills/seen_items.db
+
+# Browser profile directories (contain cached session data)
+yad2_chrome_profile/
+temp_browser_profile/
+Skills/chrome_profile/
+
+# ============================================================
+# Python
+# ============================================================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+ENV/
+*.egg-info/
+dist/
+build/
+
+# ============================================================
+# OS Specific
+# ============================================================
+.DS_Store
+Thumbs.db
+desktop.ini

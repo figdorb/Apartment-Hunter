@@ -1,0 +1,30 @@
+{
+  "cities": ["ירושלים", "מודיעין"],
+  "min_price": 5000,
+  "max_price": 10000,
+  "min_rooms": 3.0,
+  "max_rooms": 5.0,
+  "required_keywords": ["ממד", "ממ\"ד"],
+  "excluded_keywords": ["מקלט", "ממק", "ממ\"ק", "למכירה", "מכירה", "מבשרת", "מבשרת ציון"],
+  "yad2_urls": [
+    {
+      "label": "Jerusalem",
+      "url": "https://www.yad2.co.il/realestate/rent/jerusalem-area?minPrice=5000&maxPrice=10000&minRooms=3&maxRooms=5&shelter=1&area=7&city=3000"
+    },
+    {
+      "label": "Modi'in",
+      "url": "https://www.yad2.co.il/realestate/rent/center-and-sharon?minPrice=5000&maxPrice=10000&minRooms=3&maxRooms=5&shelter=1&area=8&city=1200"
+    }
+  ],
+  "facebook_groups": [
+    "https://www.facebook.com/groups/1387264628220377/",
+    "https://www.facebook.com/groups/apartmentsinjerusalem/",
+    "https://www.facebook.com/groups/157890721001581/",
+    "https://www.facebook.com/groups/569703969718225/",
+    "https://www.facebook.com/groups/888986611236156/",
+    "https://www.facebook.com/groups/172544843294",
+    "https://www.facebook.com/groups/339785562769443/",
+    "https://www.facebook.com/groups/jerusapartments/"
+  ],
+  "recipient_email": "YOUR_EMAIL@gmail.com"
+}
