@@ -12,6 +12,11 @@ Skills/fb_cookies.json
 Skills/yad2_cookies.json
 Skills/*_cookies.json
 
+# Raw cookie exports (contain live session cookies before conversion)
+raw_cookies.json
+raw_cookies.json.txt
+raw_cookies.txt
+
 # ============================================================
 # Local data
 # ============================================================

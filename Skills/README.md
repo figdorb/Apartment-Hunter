@@ -28,7 +28,7 @@ result = skill.run(inputs: dict) -> dict
 ## Install Dependencies
 
 ```powershell
-cd "c:\Users\figdo\OneDrive\Documents\Antigravity\Skills"
+cd "c:\Users\<you>\OneDrive\Documents\Antigravity\Skills"
 pip install -r requirements.txt
 ```
 
@@ -37,22 +37,22 @@ pip install -r requirements.txt
 ### Antigravity
 Copy the plugin to the Antigravity plugins directory:
 ```powershell
-xcopy /E /I "c:\Users\figdo\OneDrive\Documents\Antigravity\Skills" "C:\Users\figdo\.gemini\config\plugins\apartment-skills"
+xcopy /E /I "c:\Users\<you>\OneDrive\Documents\Antigravity\Skills" "C:\Users\<you>\.gemini\config\plugins\apartment-skills"
 ```
 Or create a symlink so changes take effect immediately:
 ```powershell
-New-Item -ItemType Junction -Path "C:\Users\figdo\.gemini\config\plugins\apartment-skills" -Target "c:\Users\figdo\OneDrive\Documents\Antigravity\Skills"
+New-Item -ItemType Junction -Path "C:\Users\<you>\.gemini\config\plugins\apartment-skills" -Target "c:\Users\<you>\OneDrive\Documents\Antigravity\Skills"
 ```
 Then restart Antigravity. The tools will appear as `apartment-agent-skills/web_scraper` etc.
 
 ### Claude Desktop
-Add to `C:\Users\figdo\AppData\Roaming\Claude\claude_desktop_config.json`:
+Add to `C:\Users\<you>\AppData\Roaming\Claude\claude_desktop_config.json`:
 ```json
 {
   "mcpServers": {
     "apartment-agent-skills": {
       "command": "python",
-      "args": ["c:/Users/figdo/OneDrive/Documents/Antigravity/Skills/mcp_server.py"]
+      "args": ["c:/Users/<you>/OneDrive/Documents/Antigravity/Skills/mcp_server.py"]
     }
   }
 }
